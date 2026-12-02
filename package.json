@@ -1,0 +1,1 @@
+{"name":"premier-lowball","version":"1.0.0","private":true,"description":"Private two-player Premier League rare-answer trivia","scripts":{"start":"node server.js","test":"node test.js"},"engines":{"node":">=18"}}
